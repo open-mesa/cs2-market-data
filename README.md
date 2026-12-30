@@ -2,18 +2,30 @@
 
 Six datasets from [cs2.sh](https://cs2.sh/). The market data ends on November 28, 2026. The item database uses the public schema from December 17, 2026.
 
-| Dataset | Coverage | Download | SQL tables |
+| Dataset | Coverage | Download | Browse |
 | --- | --- | --- | --- |
-| [CS2 Item Database](https://doi.org/10.5281/zenodo.25775690) | A complete snapshot of Counter-Strike 2 items, collections, and variants. | [ZIP](https://zenodo.org/records/25775690/files/cs2-item-database.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-item-database/data/main/items) |
-| [CS2 Skin Price History on Six Marketplaces](https://doi.org/10.5281/zenodo.25775779) | Daily bid and ask prices for 3,000 CS2 items from June through November 2026. | [ZIP](https://zenodo.org/records/25775779/files/cs2-skin-price-history.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-skin-price-history/data/main/daily_prices) |
-| [CS2 Steam Community Market Sales, 2023-2026](https://doi.org/10.5281/zenodo.25775828) | Daily median sale prices and volume for 3,000 CS2 items on the Steam Community Market. | [ZIP](https://zenodo.org/records/25775828/files/cs2-steam-market-sales.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-steam-market-sales/data/main/steam_sales) |
-| [CS2 Skin Market Indexes](https://doi.org/10.5281/zenodo.25775750) | Daily closing levels for the broad CS2 market and its main item categories. | [ZIP](https://zenodo.org/records/25775750/files/cs2-market-indexes.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-market-indexes/data/main/index_closes) |
-| [CS2 Skin Float Premiums on CSFloat](https://doi.org/10.5281/zenodo.25776223) | Median sale prices by float range for 491 CS2 skins sold on CSFloat in November 2026. | [ZIP](https://zenodo.org/records/25776223/files/cs2-float-premiums.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-float-premiums/data/main/float_premiums) |
-| [CS2 Marketplace Price Differences](https://doi.org/10.5281/zenodo.25775853) | Daily differences in closing asks for 3,000 CS2 items across six marketplaces. | [ZIP](https://zenodo.org/records/25775853/files/cs2-marketplace-price-differences.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-price-differences/data/main/price_differences) |
+| [CS2 Item Database](https://doi.org/10.5281/zenodo.25775690) | A complete snapshot of Counter-Strike 2 items, collections, and variants. | [ZIP](https://zenodo.org/records/25775690/files/cs2-item-database.zip?download=1) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-item-database/data/main/items) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-item-database) |
+| [CS2 Skin Price History on Six Marketplaces](https://doi.org/10.5281/zenodo.25775779) | Daily bid and ask prices for 3,000 CS2 items from June through November 2026. | [ZIP](https://zenodo.org/records/25775779/files/cs2-skin-price-history.zip?download=1) · [ARFF](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/CS2-Skin-Price-History.arff) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-skin-price-history/data/main/daily_prices) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-skin-price-history) |
+| [CS2 Steam Community Market Sales, 2023-2026](https://doi.org/10.5281/zenodo.25775828) | Daily median sale prices and volume for 3,000 CS2 items on the Steam Community Market. | [ZIP](https://zenodo.org/records/25775828/files/cs2-steam-market-sales.zip?download=1) · [ARFF](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/CS2-Steam-Market-Sales.arff) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-steam-market-sales/data/main/steam_sales) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-steam-market-sales) |
+| [CS2 Skin Market Indexes](https://doi.org/10.5281/zenodo.25775750) | Daily closing levels for the broad CS2 market and its main item categories. | [ZIP](https://zenodo.org/records/25775750/files/cs2-market-indexes.zip?download=1) · [ARFF](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/CS2-Skin-Market-Indexes.arff) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-market-indexes/data/main/index_closes) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-market-indexes) |
+| [CS2 Skin Float Premiums on CSFloat](https://doi.org/10.5281/zenodo.25776223) | Median sale prices by float range for 491 CS2 skins sold on CSFloat in November 2026. | [ZIP](https://zenodo.org/records/25776223/files/cs2-float-premiums.zip?download=1) · [ARFF](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/CS2-Skin-Float-Premiums.arff) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-float-premiums/data/main/float_premiums) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-float-premiums) |
+| [CS2 Marketplace Price Differences](https://doi.org/10.5281/zenodo.25775853) | Daily differences in closing asks for 3,000 CS2 items across six marketplaces. | [ZIP](https://zenodo.org/records/25775853/files/cs2-marketplace-price-differences.zip?download=1) · [ARFF](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/CS2-Marketplace-Price-Differences.arff) | [DoltHub](https://www.dolthub.com/repositories/cs2sh/cs2-price-differences/data/main/price_differences) · [Kaggle](https://www.kaggle.com/datasets/idomanteu/cs2-marketplace-price-differences) |
 
 ## Files
 
 Each ZIP contains its tables in CSV and Parquet, a README with coverage and field definitions, and SHA-256 checksums. The item database also contains the original schema JSON.
+
+The [December release](https://github.com/open-mesa/cs2-market-data/releases/tag/2026-12) includes all six ZIP files and their [SHA-256 checksums](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/SHA256SUMS.txt).
+
+## ARFF files
+
+The five ARFF files contain the same rows as the corresponding CSV and Parquet tables. Each time series counts days from the start date in its file header. A question mark means a value is missing. The item database has six related tables and is available in the ZIP. Use [ARFF-SHA256SUMS.txt](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/ARFF-SHA256SUMS.txt) to check the ARFF downloads.
+
+## OpenML
+
+- [CS2 Item Attributes](https://www.openml.org/d/48767) covers all 50,347 items. To find an item’s market name, match `item_row` to its row in `items.csv` from the December 17 snapshot. The first row after the header is 1.
+- [CS2 Skin Market Indexes](https://www.openml.org/d/48765) includes 11,648 daily closing levels.
+- [CS2 Skin Float Premiums](https://www.openml.org/d/48766) uses `buff_id` for each skin. Match it to [openml-items.csv](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/openml-items.csv) to recover the full `market_hash_name`. The ARFF download above already includes the names.
 
 ## Item selection
 
