@@ -27,6 +27,16 @@ The five ARFF files contain the same rows as the corresponding CSV and Parquet t
 - [CS2 Skin Market Indexes](https://www.openml.org/d/48765) includes 11,648 daily closing levels.
 - [CS2 Skin Float Premiums](https://www.openml.org/d/48766) uses `buff_id` for each skin. Match it to [openml-items.csv](https://github.com/open-mesa/cs2-market-data/releases/download/2026-12/openml-items.csv) to recover the full `market_hash_name`. The ARFF download above already includes the names.
 
+### November 1-28, 2026
+
+These three OpenML tables cover the same 3,000 items. Day 0 is November 1 and day 27 is November 28. Join the tables on `buff_id` and `day`. Include `marketplace` when matching prices to price differences.
+
+- [CS2 Skin Price History](https://www.openml.org/d/48770) has 494,015 daily price observations across six marketplaces.
+- [CS2 Steam Community Market Sales](https://www.openml.org/d/48768) has 82,914 daily summaries covering 22,788,557 units sold.
+- [CS2 Marketplace Price Differences](https://www.openml.org/d/48769) has 406,928 comparisons with the Steam closing ask.
+
+The full histories above start on June 1, 2026 for prices and price differences and January 1, 2023 for Steam sales.
+
 ## Item selection
 
 The price history, Steam sales, and marketplace comparisons cover 3,000 market names. The sample contains 2,000 weapon skins, 300 knives, 200 gloves, 150 cases and capsules, 250 stickers and 100 other items. Within each group, cs2.sh ranked tradable items by Steam units sold from June 1 through November 28, 2026. Ties use market_hash_name in ascending order. Each wear, StatTrak or Souvenir version has its own market name. The selection excludes separate phase and pattern variants.
